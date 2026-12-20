@@ -1,0 +1,25 @@
+request_id,department,leave_type,submitted_at,pending_hours
+L04876,Engineering,Sick,2025-12-25 01:14:00,166.8
+L04958,Sales,Sick,2025-12-25 08:21:00,159.7
+L01687,Sales,Annual,2025-12-26 05:35:00,138.4
+L00332,Engineering,Personal,2025-12-26 10:13:00,133.8
+L04343,Customer Support,Other,2025-12-26 11:34:00,132.4
+L04141,Operations,Annual,2025-12-26 11:56:00,132.1
+L00840,Finance,Annual,2025-12-26 12:25:00,131.6
+L01647,Sales,Personal,2025-12-26 12:39:00,131.3
+L03488,Finance,Sick,2025-12-26 13:53:00,130.1
+L02287,Engineering,Other,2025-12-26 13:57:00,130.1
+L03486,Sales,Personal,2025-12-26 20:19:00,123.7
+L03003,Engineering,Annual,2025-12-26 21:06:00,122.9
+L00690,Sales,Personal,2025-12-27 04:56:00,115.1
+L04266,Customer Support,Annual,2025-12-27 13:53:00,106.1
+L02652,Finance,Personal,2025-12-27 19:22:00,100.6
+L00111,Finance,Annual,2025-12-27 20:56:00,99.1
+L00832,Engineering,Other,2025-12-28 00:27:00,95.5
+L00801,Engineering,Annual,2025-12-28 01:47:00,94.2
+L03588,Engineering,Annual,2025-12-28 02:14:00,93.8
+L04693,Finance,Other,2025-12-28 10:35:00,85.4
+L02132,Sales,Sick,2025-12-28 19:55:00,76.1
+L03798,Customer Support,Annual,2025-12-29 03:45:00,68.3
+L01988,Operations,Personal,2025-12-29 12:58:00,59.0
+L00720,Customer Support,Sick,2025-12-29 21:37:00,50.4
